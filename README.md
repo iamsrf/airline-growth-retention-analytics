@@ -1,5 +1,4 @@
-# airline-growth-retention-analytics
-Power BI analysis of loyalty churn and booking campaign efficiency (Python, MySQL, DAX)
+
 # Airline Growth & Retention Analytics
 
 An end-to-end commercial analytics project examining loyalty member attrition, booking channel conversion, and paid acquisition efficiency across two airline datasets. 
