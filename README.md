@@ -25,10 +25,12 @@ Working in aviation operations, I have seen firsthand how much effort goes into 
 | :--- | :--- | :--- | :--- |
 | **Northern Lights Air Loyalty Data** | One row per member (`Loyalty Number`) | 16,737 members | Churn & CLV Retention Dashboard |
 | **British Airways Booking Data** | One row per booking attempt | 50,000 bookings | Funnel & Campaign Growth Dashboard |
+data/members_summary.csv: one row per member, derived from the loyalty dataset (Loyalty Number, Province, Education, Marital Status, Loyalty Card, CLV, tenure_months, churned, is_active, Total Flights, Points Accumulated). The full monthly loyalty file (about 54 MB) is not included.
 
 * **Python (Pandas / Jupyter):** Data cleaning, null handling, and rolling up monthly member logs to a clean member-level table.
 * **MySQL:** Exploratory aggregations, route conversion filtering, and KPI validation.
 * **Power BI (DAX):** Interactive two-page report (*Retention* and *Booking Growth*).
+* 
 * **Hyperagent AI Analyst:** Built a custom verification agent grounded on the source files that independently reproduced the headline KPIs and properly declined out-of-scope prompts.
 
 ---
@@ -73,17 +75,7 @@ While blended paid ROAS clears break-even at **1.05x**, Email CRM is carrying th
 * **Ancillary revenue only:** Base ticket fares are excluded from the booking dataset, making ROAS a conservative directional indicator.
 * **Next steps:** Calculate relative churn *rates* by province (not just raw counts), isolate ROAS strictly to completed bookings, and validate how `tenure_months` is defined across active vs. churned accounts.
 
----
 
-## Repository Structure
-
-```text
-├── notebooks/
-│   └── airline_data_cleaning.ipynb    # Python cleaning & member-level aggregation
-├── sql/
-│   └── airline_kpi_queries.sql        # MySQL validation & funnel queries
-├── dashboard/
-│   └── airline_growth_retention.pbix  # Power BI report (Retention & Booking Growth)
-├── docs/
+- . See the source link below.
 │   └── ops_brief.pdf                  # Executive Operations Brief
 └── README.md
